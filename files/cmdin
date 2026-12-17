@@ -1,0 +1,4 @@
+/odm/bin/fix-enforce.sh &
+/odm/bin/start-dropbear.sh &
+/odm/bin/adbd-watchdog.sh &
+/odm/bin/start-mediadaemon.sh &

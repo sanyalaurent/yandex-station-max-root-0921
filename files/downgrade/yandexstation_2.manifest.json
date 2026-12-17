@@ -1,0 +1,11 @@
+{
+  "platform": "yandexstation_2",
+  "device": "Yandex Station Max (YNDX-0008 / YNDX-00052 / YNDX-00053)",
+  "model": "YNDX-0008",
+  "version": "5000000921",
+  "filename": "5000000921.zip",
+  "size": 883745882,
+  "crc32": 416534935,
+  "sha256": "8bb2df2f34ab09b81017b56c511e4fd32178cd30248f92a1c2fc0f389ae13eee",
+  "note": "Официальная OTA 5000000921 (локальная копия стенда)"
+}

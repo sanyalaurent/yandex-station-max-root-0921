@@ -1,0 +1,200 @@
+escalate: pid=11669 uid=2000 comm set
+bridge: companion pid 11670
+mali: UK 11.13
+import rc=0 errno=0 gpu=0x100000000
+commit before-pin rc=0 errno=0 value=0
+submit atom=2 req=0x305 rc=0 errno=0
+commit pinned rc=0 errno=0 value=1
+submit atom=3 req=0x206 rc=0 errno=0
+commit after-release rc=0 errno=0 value=0
+cycle 1: ring freed (atoms 2/3)
+reclaim diag: valid=1 first=2 last=2 contiguous=1 same_flags=1 range_ok=0 unique=1 accepted=0
+reclaim diag: valid=1 first=2 last=2 contiguous=1 same_flags=1 range_ok=0 unique=1 accepted=0
+reclaim diag: valid=3 first=0 last=2 contiguous=1 same_flags=1 range_ok=1 unique=1 accepted=1
+cycle 1: table governed by block 2, pa0=0x746c6000
+cycle 1: selftest ok (0x5244435900000103)
+image: ARM64 magic at PA 0x1080000 (slot 0)
+image: first 0x40 bytes: 1445bfff91005a4d 0000000001080000 000000000193a000 000000000000000a 0000000000000000 0000000000000000 0000000000000000 00000040644d5241
+image: raw text_offset=0x1080000 image_size=0x193a000
+scan diag: resumed page read PA=0x02258000
+import rc=0 errno=0 gpu=0x100002000
+commit before-pin rc=0 errno=0 value=0
+submit atom=4 req=0x305 rc=0 errno=0
+commit pinned rc=0 errno=0 value=1
+submit atom=5 req=0x206 rc=0 errno=0
+commit after-release rc=0 errno=0 value=0
+cycle 2: ring freed (atoms 4/5)
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+cycle 2: no reclaim after 24 blocks
+scan diag: window refresh failed
+import rc=0 errno=0 gpu=0x100004000
+commit before-pin rc=0 errno=0 value=0
+submit atom=6 req=0x305 rc=0 errno=0
+commit pinned rc=0 errno=0 value=1
+submit atom=7 req=0x206 rc=0 errno=0
+commit after-release rc=0 errno=0 value=0
+cycle 3: ring freed (atoms 6/7)
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+cycle 3: no reclaim after 24 blocks
+scan diag: window refresh failed
+scan diag: retry PA low=0x02453000
+import rc=0 errno=0 gpu=0x100006000
+commit before-pin rc=0 errno=0 value=0
+submit atom=8 req=0x305 rc=0 errno=0
+commit pinned rc=0 errno=0 value=1
+submit atom=9 req=0x206 rc=0 errno=0
+commit after-release rc=0 errno=0 value=0
+cycle 4: ring freed (atoms 8/9)
+reclaim diag: valid=1 first=2 last=2 contiguous=1 same_flags=1 range_ok=0 unique=1 accepted=0
+reclaim diag: valid=1 first=2 last=2 contiguous=1 same_flags=1 range_ok=0 unique=1 accepted=0
+reclaim diag: valid=1 first=2 last=2 contiguous=1 same_flags=1 range_ok=0 unique=1 accepted=0
+reclaim diag: valid=1 first=2 last=2 contiguous=1 same_flags=1 range_ok=0 unique=1 accepted=0
+reclaim diag: valid=1 first=2 last=2 contiguous=1 same_flags=1 range_ok=0 unique=1 accepted=0
+reclaim diag: valid=1 first=2 last=2 contiguous=1 same_flags=1 range_ok=0 unique=1 accepted=0
+reclaim diag: valid=1 first=2 last=2 contiguous=1 same_flags=1 range_ok=0 unique=1 accepted=0
+reclaim diag: valid=1 first=2 last=2 contiguous=1 same_flags=1 range_ok=0 unique=1 accepted=0
+reclaim diag: valid=1 first=2 last=2 contiguous=1 same_flags=1 range_ok=0 unique=1 accepted=0
+reclaim diag: valid=1 first=2 last=2 contiguous=1 same_flags=1 range_ok=0 unique=1 accepted=0
+reclaim diag: valid=1 first=2 last=2 contiguous=1 same_flags=1 range_ok=0 unique=1 accepted=0
+reclaim diag: valid=1 first=2 last=2 contiguous=1 same_flags=1 range_ok=0 unique=1 accepted=0
+reclaim diag: valid=1 first=2 last=2 contiguous=1 same_flags=1 range_ok=0 unique=1 accepted=0
+reclaim diag: valid=1 first=2 last=2 contiguous=1 same_flags=1 range_ok=0 unique=1 accepted=0
+reclaim diag: valid=1 first=2 last=2 contiguous=1 same_flags=1 range_ok=0 unique=1 accepted=0
+reclaim diag: valid=1 first=2 last=2 contiguous=1 same_flags=1 range_ok=0 unique=1 accepted=0
+reclaim diag: valid=1 first=2 last=2 contiguous=1 same_flags=1 range_ok=0 unique=1 accepted=0
+reclaim diag: valid=1 first=2 last=2 contiguous=1 same_flags=1 range_ok=0 unique=1 accepted=0
+reclaim diag: valid=1 first=2 last=2 contiguous=1 same_flags=1 range_ok=0 unique=1 accepted=0
+reclaim diag: valid=1 first=2 last=2 contiguous=1 same_flags=1 range_ok=0 unique=1 accepted=0
+reclaim diag: valid=1 first=2 last=2 contiguous=1 same_flags=1 range_ok=0 unique=1 accepted=0
+reclaim diag: valid=1 first=2 last=2 contiguous=1 same_flags=1 range_ok=0 unique=1 accepted=0
+reclaim diag: valid=1 first=2 last=2 contiguous=1 same_flags=1 range_ok=0 unique=1 accepted=0
+reclaim diag: valid=1 first=2 last=2 contiguous=1 same_flags=1 range_ok=0 unique=1 accepted=0
+cycle 4: no reclaim after 24 blocks
+scan diag: window refresh failed
+import rc=0 errno=0 gpu=0x100008000
+commit before-pin rc=0 errno=0 value=0
+submit atom=10 req=0x305 rc=0 errno=0
+commit pinned rc=0 errno=0 value=1
+submit atom=11 req=0x206 rc=0 errno=0
+commit after-release rc=0 errno=0 value=0
+cycle 5: ring freed (atoms 10/11)
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=0 first=-1 last=-1 contiguous=0 same_flags=1 range_ok=1 unique=1 accepted=0
+reclaim diag: valid=3 first=0 last=2 contiguous=1 same_flags=1 range_ok=1 unique=1 accepted=1
+cycle 5: table governed by block 97, pa0=0x5f216000
+cycle 5: selftest ok (0x5244435900000562)
+import rc=0 errno=0 gpu=0x10000a000
+commit before-pin rc=0 errno=0 value=0
+submit atom=12 req=0x305 rc=0 errno=0
+commit pinned rc=0 errno=0 value=1
+submit atom=13 req=0x206 rc=0 errno=0
+commit after-release rc=0 errno=0 value=0
+cycle 6: ring freed (atoms 12/13)
+reclaim diag: valid=1 first=2 last=2 contiguous=1 same_flags=1 range_ok=0 unique=1 accepted=0
+reclaim diag: valid=1 first=2 last=2 contiguous=1 same_flags=1 range_ok=0 unique=1 accepted=0
+reclaim diag: valid=1 first=2 last=2 contiguous=1 same_flags=1 range_ok=0 unique=1 accepted=0
+reclaim diag: valid=1 first=2 last=2 contiguous=1 same_flags=1 range_ok=0 unique=1 accepted=0
+reclaim diag: valid=3 first=0 last=2 contiguous=1 same_flags=1 range_ok=1 unique=1 accepted=1
+cycle 6: table governed by block 102, pa0=0x72b8b000
+cycle 6: selftest ok (0x5244435900000667)
+scan: hit 0x26b8f98: tasks_pair=1@+0x140 cred_cands=3 rel[task=0 mm=1 pid=0 cred=1]
+scan: 1121 pages, 1 hits -> init_task tasks@0x26b8cd8 comm@0x26b8f98 (D_tasks=0x2c0) 3 cred cands
+init: cand 0 (0x26b8880) rejected: no 8-run of expected id
+init: cand 1 (0x26b9e78) rejected: no 8-run of expected id
+init_cred PA 0x26cb268 (cand 2): caps permitted=0x3fffffffff effective=0x3fffffffff bset=0x3fffffffff sid=1 uid_off=0x4
+cred: usage=4 uid=0 gid=0 suid=0 sgid=0 euid=0 egid=0 fsuid=0 fsgid=0 securebits=0x0
+cred: cap_permitted=0x3fffffffff effective=0x3fffffffff bset=0x3fffffffff ambient=0x0
+import rc=0 errno=0 gpu=0x10000c000
+commit before-pin rc=0 errno=0 value=0
+submit atom=14 req=0x305 rc=0 errno=0
+commit pinned rc=0 errno=0 value=1
+submit atom=15 req=0x206 rc=0 errno=0
+commit after-release rc=0 errno=0 value=0
+cycle 7: ring freed (atoms 14/15)
+reclaim diag: valid=1 first=2 last=2 contiguous=1 same_flags=1 range_ok=0 unique=1 accepted=0
+reclaim diag: valid=1 first=2 last=2 contiguous=1 same_flags=1 range_ok=0 unique=1 accepted=0
+reclaim diag: valid=3 first=0 last=2 contiguous=1 same_flags=1 range_ok=1 unique=1 accepted=1
+cycle 7: table governed by block 105, pa0=0x5e7e7000
+cycle 7: selftest ok (0x524443590000076a)
+walk: task@0x1b8dd6d8 comm@+0x740 pid@+0x580 cred@0xf03f000 (pair@+0x730 uid_off=0x4) tss@0x4e716300 osid=822 sid=822
+own cred PA 0xf03f000 tss PA 0x4e716300 osid=822 sid=822
+cred: usage=4 uid=2000 gid=2000 suid=2000 sgid=2000 euid=2000 egid=2000 fsuid=2000 fsgid=2000 securebits=0x2f
+cred: cap_permitted=0x0 effective=0x0 bset=0xc0 ambient=0x0
+bridge: writing ids=0 caps=0x3fffffffff securebits=0 sid=57 (init)
+cred trace: win start idx=14
+cred trace: win rc=0 idx=15
+cred trace: win start idx=15
+cred trace: win rc=0 idx=16
+cred trace: win start idx=16
+cred trace: win rc=0 idx=17
+cred trace: win start idx=17
+cred trace: win rc=0 idx=18
+cred trace: win start idx=18
+cred trace: win rc=0 idx=19
+bridge: worker READY - type commands, 'exit' to end
