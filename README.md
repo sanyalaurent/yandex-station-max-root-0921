@@ -1,5 +1,7 @@
 # Яндекс Станция Макс — root на прошивке 0921
 
+**Связанный проект** · [LED-матрица 25×16 и GIF-анимации](https://github.com/sanyalaurent/yandex-station-max-led) · [Скачать комплект](https://github.com/sanyalaurent/yandex-station-max-led/releases/latest/download/Station-Max-LED.zip) · [Параметры экрана](docs/led-matrix.md)
+
 **Проверено на:** Яндекс Станция Макс (YNDX-00053, rev5, платформа `yandexstation_2`),
 Android 9 (YaOS), прошивка **`PPR1.180610.011.5000000921`** — та самая, что стояла на станции
 изначально (до OTA на 1119)
